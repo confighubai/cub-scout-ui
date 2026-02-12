@@ -31,6 +31,16 @@ src/
   test/adapter.test.ts       # parser unit tests
 ```
 
+## Data flow
+
+```mermaid
+flowchart LR
+  A["cub-scout CLI JSON"] --> B["Parser (src/lib/cubScoutAdapter.ts)"]
+  B --> C["Explorer model"]
+  C --> D["Tree UI (SimpleTreeView)"]
+  D --> E["Node details pane"]
+```
+
 ## Quick start (Local mode, no OAuth)
 
 ```bash
